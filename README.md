@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/140c3460-f70c-47e5-b2a8-4ce40fe150b8
+
 ﻿# PWD Management System
 
 A Django-based public works department (PWD) management system designed to manage contractors, staff, tenders, work assignments, complaints, and progress tracking.
